@@ -2,6 +2,7 @@
 
 - [PostgreSQL ANALYZE](./PostgreSQL%20ANALYZE.md)
 - [PostgreSQL Atomics](./PostgreSQL%20Atomics.md)
+- [PostgreSQL Buffer Ring](./PostgreSQL%20Buffer%20Ring.md)
 - [PostgreSQL CREATE INDEX CONCURRENTLY](./PostgreSQL%20CIC.md)
 - [PostgreSQL COPY FROM](./PostgreSQL%20COPY%20FROM.md)
 - [PostgreSQL COPY TO](./PostgreSQL%20COPY%20TO.md)
