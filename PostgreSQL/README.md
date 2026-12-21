@@ -21,6 +21,7 @@
 - [PostgreSQL Generic WAL Type](./PostgreSQL%20Generic%20WAL%20Type.md)
 - [PostgreSQL GUC](./PostgreSQL%20GUC.md)
 - [PostgreSQL Locking](./PostgreSQL%20Locking.md)
+- [PostgreSQL Logging](./PostgreSQL%20Logging.md)
 - [PostgreSQL LWLock](./PostgreSQL%20LWLock.md)
 - [PostgreSQL Multi-Insert](./PostgreSQL%20Multi-Insert.md)
 - [PostgreSQL Plan Hint GUC](./PostgreSQL%20Plan%20Hint%20GUC.md)
